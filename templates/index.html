@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>{{ isim }} | Profile</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #eef2f3; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); width: 350px; text-align: center; }
+        .skill-tag { background: #3498db; color: white; padding: 5px 10px; border-radius: 20px; font-size: 12px; display: inline-block; margin: 2px; }
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        p { color: #7f8c8d; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>{{ isim }}</h1>
+    <div id="info-area" style="display: none;"> 
+            <p><strong>{{ unvan }}</strong></p>
+        <p>📍 {{ lokasyon }}</p>
+        <hr>
+        <p>{{ durum }}</p>
+        <div>
+            {% for skill in yetenekler %}
+                <span class="skill-tag">{{ skill }}</span>
+            {% endfor %}
+        </div>
+    </div>
+        <button id="toggle-btn" onclick="bilgileriGoster()">Informationen anzeigen</button>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>

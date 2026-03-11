@@ -1,0 +1,4 @@
+*.css linguist-documentation=true
+*.html linguist-documentation=true
+*.py linguist-detectable=true
+*.js linguist-detectable=true

@@ -1,0 +1,7 @@
+{
+    "isim": "Mustafa Kemal",
+    "unvan": "Informatikingenieur (B.Sc.)",
+    "durum": "Entwickelt Full-Stack",
+    "yetenekler": ["Python", "FastAPI", "HTML", "CSS", "JSON", "JS"],
+    "lokasyon": "Samsun, Türkei"
+}
